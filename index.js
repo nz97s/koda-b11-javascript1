@@ -1,5 +1,5 @@
 let pi = 0
-let r = 14,luas,keliling
+let r = 14, luas = 0, keliling = 0
 
 if (r % 7 == 0) {
     pi = 22/7
