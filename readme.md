@@ -22,3 +22,8 @@ output --> stop
 1. Object circle memiliki key circlerad, pi1, dan pi2 serta method pichoice, areaofCirc, dan circumCirc
 1. Ketika areaofCirc di panggil maka pichoice juga di panggil untuk menentukan pi untuk mengitung luas lingkaran
 1. Ketika circumCirc di panggil maka pichoice juga di panggil untuk menentukan pi untuk mengitung keliling lingkaran
+
+---
+1. Sebuah fungsi main dengan parameter r dan callback, lalu 2 fungsi dengan nama areaCirck dan circumCirc untuk mengitung luas dan kelilung lingkaran
+1. Dimana ketika fungsi utama di panggil dengan nilai r yang di berikan dan nama fungsi yang ingin di gunakan
+1. maka akan menampilkan hasil dari luas dan keliling lingkaran dari jari jari yang sudah di berikan
