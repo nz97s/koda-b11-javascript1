@@ -37,12 +37,24 @@ let circle = {
     },
     areaofCirc : function() {
         let area = (this.circleRad * this.circleRad) * this.pichoice()
-        return "Area of Circle Radius " + this.circumRad + " = " + area
+        return area
     },
     circumCirc : function() {
         let circum = 2 * this.circleRad * this.pichoice()
-        return "Circumfarance of Circle Radius " + this.circumRad + " = " + circum
+        return circum
+    },
+    showResult : function() {
+        console.log("Area of Circle Radius " + this.circleRad + " = " + this.areaofCirc() + "\n" + "Circumfarance of Circle Radius " + this.circleRad + " = " + this.circumCirc())
     }
 }
-console.log(circle.areaofCirc())
-console.log(circle.circumCirc())
+
+circle.circleRad = 7
+circle.showResult()
+circle.circleRad = 10
+circle.showResult()
+circle.circleRad = 9
+circle.showResult()
+circle.circleRad = 17
+circle.showResult()
+circle.circleRad = 42
+circle.showResult()
