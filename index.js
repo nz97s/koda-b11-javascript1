@@ -10,8 +10,8 @@ function lingkaran(r) {
     luas = (r * r) * pi
     keliling = 2 * pi * r
 
-    console.log(luas,keliling)
+    return "Luas Lingkaran = " + luas + " Keliling Lingkaran = " + keliling
 }
 
-lingkaran(14)
+console.log(lingkaran(14))
 
