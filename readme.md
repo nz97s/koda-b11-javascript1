@@ -16,3 +16,9 @@ if -- true --> pi --> luas --> keliling --> output
 if -- false --> pi2 --> luas 
 output --> stop
 ```
+
+---
+
+1. Object circle memiliki key circlerad, pi1, dan pi2 serta method pichoice, areaofCirc, dan circumCirc
+1. Ketika areaofCirc di panggil maka pichoice juga di panggil untuk menentukan pi untuk mengitung luas lingkaran
+1. Ketika circumCirc di panggil maka pichoice juga di panggil untuk menentukan pi untuk mengitung keliling lingkaran
