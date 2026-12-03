@@ -59,22 +59,19 @@
 // circle.circleRad = 42
 // circle.showResult()
 
-function main(r,callback) {
-    console.log(callback(r))
+function main(r,pislc,callback) {
+    console.log(callback(r,pislc))
 }
-function areaCirc(r) {
-    let pi = 0
+function piSelect(r,pislc) {
     if (r % 7 == 0) {
-        pi = 22/7
-    } else { pi = 3.14 }
-    return "Area of Circle Radius " + r  + " = "+ ((r * r) * pi)
+        return pislc(r,22/7)
+    } else { return pislc(r,3.14) }
 }
-function circumCirc(r) {
-    let pi = 0
-    if (r % 7 == 0) {
-        pi = 22/7
-    } else { pi = 3.14 }
-    return "Circumfarance of Circle Radius " + r + " = " + (2 * r * pi)
+function areaCirc(r,pislc) {
+    return "Area of Circle Radius " + r  + " = "+ ((r * r) * pislc)
+}
+function circumCirc(r,pislc) {
+    return "Circumfarance of Circle Radius " + r + " = " + (2 * r * pislc)
 }
 
 main(14,areaCirc)
