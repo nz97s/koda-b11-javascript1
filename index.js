@@ -64,8 +64,8 @@ function main(r,callback) {
 }
 function piSelect(r) {
     if (r % 7 == 0) {
-        return pi
-    } else { return pi }
+        return 22/7
+    } else { return 3.14 }
 }
 function areaCirc(r,pislc) {
     return "Area of Circle Radius " + r  + " = "+ ((r * r) * piSelect(r))
