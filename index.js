@@ -62,7 +62,7 @@
 function main(r,callback) {
     console.log(callback(r))
 }
-function piSelect(r,pislc) {
+function piSelect(r) {
     if (r % 7 == 0) {
         return 22/7
     } else { return 3.14 }
